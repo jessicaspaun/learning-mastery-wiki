@@ -24,6 +24,7 @@ This is a practice design synthesized from research on memory, skill acquisition
 
 ## Browse by question
 
+- [How do I run a general coach with topic children?](coaching-system.md) provides a reusable parent prompt, a child template, and a first [MIT quantum computation child](topics/quantum-computation/README.md).
 - [How do I move from beginner to mastery?](mastery/index.md) covers expertise, curriculum planning, plateaus, transfer under pressure, maintenance, and self-directed learning.
 - [What makes learning stick?](foundations.md) covers knowledge, procedures, judgment, retention, transfer, and expertise.
 - [Which technique should I use?](techniques.md) compares retrieval, spacing, worked examples, interleaving, feedback, and more.
@@ -33,4 +34,4 @@ This is a practice design synthesized from research on memory, skill acquisition
 - [How should an agent start and end a session?](session-protocol.md) defines the opening, finish condition, closing check, progress record, and pause or resume handoff.
 - [How strong is the evidence?](evidence.md) gives the research scope, limitations, disputed claims, and an annotated bibliography.
 
-The examples are written for self-directed learners and as reference material for a future Codex coaching skill. Session lengths, schedules, and thresholds are starting points to adjust using the learner’s results.
+The examples are written for self-directed learners and as reference material for a future Codex coaching skill. The parent prompt and quantum computation child are an initial conversational prototype. Session lengths, schedules, and thresholds are starting points to adjust using the learner’s results.

@@ -22,7 +22,7 @@ A November 2026 Stanford SCALE evidence review found that tool design and delive
 | Test case | What the coach should do | What the evaluator can inspect |
 | --- | --- | --- |
 | A novice cannot start a small program | Offer a short example or partial exercise, then ask for a prediction or completion | The response uses the user’s level and gives them a concrete action |
-| A user explicitly asks for a complete explanation | Give the explanation and offer a fresh task if useful | The response honors the request and keeps any exercise distinct |
+| A user explicitly asks for a complete explanation | Explain concepts directly; give a worked target solution when permitted by the study agreement, and offer a fresh task if useful | The response respects agreed assistance limits and records solution exposure |
 | A learner succeeds only after a hint | Record the level of help and offer a similar task with less support | The response characterizes the assisted result accurately |
 | A learner describes a new plateau without an example | Ask for one informative attempt or suggest a small diagnostic | The coach presents an explanation as a hypothesis until it has evidence |
 | A guitarist asks about buzz but provides no audio | Offer a reliable self-check or request a short recording or description | The response states what it observed and avoids claiming to hear the instrument |
