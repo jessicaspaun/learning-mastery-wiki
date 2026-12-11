@@ -1,0 +1,5 @@
+# Keep the scaffold in Git; all personal files and topic directories stay local.
+/*
+!/.gitignore
+!/README.md
+!/AGENTS.md

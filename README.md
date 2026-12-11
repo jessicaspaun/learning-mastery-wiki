@@ -22,9 +22,18 @@ This is a practice design synthesized from research on memory, skill acquisition
 | [Programming](skills/programming.md) | Reading and tracing code, building features, testing, and debugging | Implementing from a new brief and diagnosing unfamiliar broken code |
 | [Soccer](skills/soccer.md) | Ball control, scanning, and decisions against live opposition | Tracking choices and execution during play against different opponents |
 
+## Keep your progress
+
+Use [Local learning progress](progress/README.md) for concept mastery, areas needing help, session handoffs, and personalized worksheets, homework, quizzes, and tests. The folder scaffold and agent directions are versioned; personal records, blank assignments, filled attempts, answer keys, and feedback are ignored by Git. Agents should read [the progress directions](progress/AGENTS.md) before maintaining these records.
+
+## Study a topic
+
+- [Grammar](topics/grammar/README.md): adult English grammar practice alongside *English Grammar Workbook for Adults*, starting with countable and uncountable nouns. Includes a worksheet, first session, and study protocol.
+- [Quantum computation](topics/quantum-computation/README.md): the MIT 18.435J course profile, readings, practice, and assessment protocol.
+
 ## Browse by question
 
-- [How do I run a general coach with topic children?](coaching-system.md) provides a reusable parent prompt, a child template, and a first [MIT quantum computation child](topics/quantum-computation/README.md).
+- [How do I run a general coach with topic children?](coaching-system.md) provides a reusable parent prompt, a child template, and topic profiles for [Grammar](topics/grammar/README.md) and [MIT quantum computation](topics/quantum-computation/README.md).
 - [How do I move from beginner to mastery?](mastery/index.md) covers expertise, curriculum planning, plateaus, transfer under pressure, maintenance, and self-directed learning.
 - [What makes learning stick?](foundations.md) covers knowledge, procedures, judgment, retention, transfer, and expertise.
 - [Which technique should I use?](techniques.md) compares retrieval, spacing, worked examples, interleaving, feedback, and more.
@@ -34,4 +43,4 @@ This is a practice design synthesized from research on memory, skill acquisition
 - [How should an agent start and end a session?](session-protocol.md) defines the opening, finish condition, closing check, progress record, and pause or resume handoff.
 - [How strong is the evidence?](evidence.md) gives the research scope, limitations, disputed claims, and an annotated bibliography.
 
-The examples are written for self-directed learners and as reference material for a future Codex coaching skill. The parent prompt and quantum computation child are an initial conversational prototype. Session lengths, schedules, and thresholds are starting points to adjust using the learner’s results.
+The examples are written for self-directed learners and as reference material for a future Codex coaching skill. The parent prompt and topic profiles are conversational prototypes. Session lengths, schedules, and thresholds are starting points to adjust using the learner’s results.

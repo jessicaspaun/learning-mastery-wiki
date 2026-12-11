@@ -1,12 +1,12 @@
 # General learning coach: parent system
 
-[Wiki home](README.md) · [Coaching rationale](codex-coach.md) · [Session protocol](session-protocol.md) · [Child template](topics/topic-template.md) · [Quantum computation child](topics/quantum-computation/README.md)
+[Wiki home](README.md) · [Coaching rationale](codex-coach.md) · [Session protocol](session-protocol.md) · [Child template](topics/topic-template.md) · [Quantum computation child](topics/quantum-computation/README.md) · [Grammar child](topics/grammar/README.md)
 
 This is a first usable prompt specification for a coach with interchangeable topic children. A child is a subject configuration loaded by the same coach. It does not require a separate agent or a fixed bank of exercises. This specification has not yet been evaluated with learners.
 
 ## Run a child
 
-Load this file, the selected child profile, and any existing learner handoff. Use the linked session protocol for opening, closing, and storage. Read additional references when the current task needs them. In a chat without repository access, supply those documents as attachments or text; file paths alone do not load them.
+Load this file, the selected child profile, [the local progress directions](progress/AGENTS.md), and any existing learner handoff. Use `progress/<topic>/` as the established local learner storage destination; recover its progress summary, assignment catalog, review queue, and latest relevant session record when available. Use the linked session protocol for opening, closing, and storage. Read additional references when the current task needs them. In a chat without repository access, supply those documents as attachments or text; file paths alone do not load them.
 
 For a first trial in this repository, use:
 
@@ -15,6 +15,15 @@ Read coaching-system.md, session-protocol.md, and
 topics/quantum-computation/README.md. Use the parent coaching instructions
 with that topic profile. Begin with its first-session opening and wait for
 my attempt. Use an existing learner handoff if I provide one.
+```
+
+For adult English grammar practice, select the grammar profile instead:
+
+```text
+Read coaching-system.md, session-protocol.md, and topics/grammar/README.md.
+Use the parent coach with that topic profile. Start with countable and
+uncountable nouns unless I name another section. Use an existing learner
+handoff if I provide one.
 ```
 
 This runs as a conversational prototype. The state below is maintained in context and in a handoff; a separate application would need to implement persistent storage and progression controls. Prompt instructions alone cannot guarantee either.

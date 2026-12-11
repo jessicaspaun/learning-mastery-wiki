@@ -71,7 +71,7 @@ Suggested review gap or agreed date:
 If paused: unfinished step and exact next action
 ```
 
-Keep learner records in the learner’s agreed storage location. This public research repository contains reusable protocol examples. Publishing a learner’s personal session record requires their authorization. Claim a record was saved only after the write succeeds. If saving fails, include the record in the closing message so the learner can carry it into the next session.
+The established local storage location is `progress/<topic>/`; follow [the agent directions](progress/AGENTS.md). Store current concept evidence in `progress.md`, reviews in `reviews.md`, dated handoffs in `sessions/`, and assignment files in `assignments/`. Keep reusable protocols tracked and personal contents ignored. Keep learner records in the learner’s agreed storage location. This public research repository contains reusable protocol examples. Publishing a learner’s personal session record requires their authorization. Claim a record was saved only after the write succeeds. If saving fails, include the record in the closing message so the learner can carry it into the next session.
 
 ## Fit the final check to the skill
 
